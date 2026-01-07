@@ -141,11 +141,3 @@ Transformation: Extraction des gouvernorats et classification des types
 Analyse descriptive: Calcul des statistiques (moyennes, totaux, proportions)
 Visualisation: Création de 5 graphiques professionnels
 Interprétation: Analyse des tendances et des disparités régionales
-
-
-[Nom du professeur] pour l'encadrement
-Communauté R pour les ressources et documentation
-
-
-⭐ Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile !
-📌 Dernière mise à jour: Janvier 2025
